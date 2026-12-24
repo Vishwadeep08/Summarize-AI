@@ -17,8 +17,7 @@ function EnglishSum() {
         method: "POST",
         headers: {
           "content-type": "application/json",
-          "X-RapidAPI-Key":
-            "ad4920664fmsh4fcdf78fcf1255cp1bb34fjsn4be2df40d4ef",
+          "X-RapidAPI-Key": import.meta.env.VITE_RAPIDAPI_KEY,
           "X-RapidAPI-Host": "text-analysis12.p.rapidapi.com",
         },
         body: JSON.stringify({

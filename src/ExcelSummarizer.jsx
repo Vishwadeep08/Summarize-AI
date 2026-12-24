@@ -87,8 +87,7 @@ function ExcelSummarizer() {
         method: "POST",
         headers: {
           "content-type": "application/x-www-form-urlencoded",
-          "X-RapidAPI-Key":
-            "cde3527173mshb8e475909a52a92p19fd86jsn06e22de375a2",
+          "X-RapidAPI-Key": import.meta.env.VITE_RAPIDAPI_KEY,
           "X-RapidAPI-Host": "text-translator2.p.rapidapi.com",
         },
         body: encodedParams,
@@ -114,8 +113,7 @@ function ExcelSummarizer() {
         method: "POST",
         headers: {
           "content-type": "application/json",
-          "X-RapidAPI-Key":
-            "6c85eae52dmsha9e57e6fd3ad196p1eb388jsn89da8942907b",
+          "X-RapidAPI-Key": import.meta.env.VITE_RAPIDAPI_KEY,
           "X-RapidAPI-Host": "text-analysis12.p.rapidapi.com",
         },
         body: JSON.stringify({
@@ -147,8 +145,7 @@ function ExcelSummarizer() {
         method: "POST",
         headers: {
           "content-type": "application/x-www-form-urlencoded",
-          "X-RapidAPI-Key":
-            "cde3527173mshb8e475909a52a92p19fd86jsn06e22de375a2",
+          "X-RapidAPI-Key": import.meta.env.VITE_RAPIDAPI_KEY,
           "X-RapidAPI-Host": "text-translator2.p.rapidapi.com",
         },
         body: encodedParams,

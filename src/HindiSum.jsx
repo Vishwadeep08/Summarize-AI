@@ -29,8 +29,7 @@ function HindiSum() {
         method: "POST",
         headers: {
           "content-type": "application/x-www-form-urlencoded",
-          "X-RapidAPI-Key":
-            "6c85eae52dmsha9e57e6fd3ad196p1eb388jsn89da8942907b",
+          "X-RapidAPI-Key": import.meta.env.VITE_RAPIDAPI_KEY,
           "X-RapidAPI-Host": "text-translator2.p.rapidapi.com",
         },
         body: encodedParams,
@@ -61,8 +60,7 @@ function HindiSum() {
         method: "POST",
         headers: {
           "content-type": "application/x-www-form-urlencoded",
-          "X-RapidAPI-Key":
-            "6c85eae52dmsha9e57e6fd3ad196p1eb388jsn89da8942907b",
+          "X-RapidAPI-Key": import.meta.env.VITE_RAPIDAPI_KEY,
           "X-RapidAPI-Host": "text-translator2.p.rapidapi.com",
         },
         body: encodedParams,
@@ -89,8 +87,7 @@ function HindiSum() {
         method: "POST",
         headers: {
           "content-type": "application/json",
-          "X-RapidAPI-Key":
-            "6c85eae52dmsha9e57e6fd3ad196p1eb388jsn89da8942907b",
+          "X-RapidAPI-Key": import.meta.env.VITE_RAPIDAPI_KEY,
           "X-RapidAPI-Host": "text-analysis12.p.rapidapi.com",
         },
         body: JSON.stringify({
